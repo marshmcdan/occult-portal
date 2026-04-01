@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Occult Portal | Free Numerology Profile</title>
+    <meta
+      name="description"
+      content="Generate an instant, privacy-forward numerology profile from your name and birth details."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">◐</span>
+            <span class="brand-text">Occult Portal</span>
+          </div>
+          <a class="top-link" href="#future-tiers">Coming Soon</a>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <p class="eyebrow">Tier 1 Live Now</p>
+            <h1>Free Numerology Profile</h1>
+            <p class="hero-text">
+              Enter your name and birth details to generate an instant numerology snapshot.
+              Structured, immediate, and automated.
+            </p>
+            <div class="hero-points">
+              <span>Life Path</span>
+              <span>Expression</span>
+              <span>Soul Urge</span>
+              <span>Personality</span>
+              <span>Birthday</span>
+            </div>
+            <div class="hero-actions">
+              <a class="button primary" href="#profile-form">Get My Numbers</a>
+              <a class="button secondary" href="#privacy-note">Privacy First</a>
+            </div>
+          </section>
+
+          <aside class="hero-panel">
+            <p class="panel-kicker">Automated symbolic profile</p>
+            <ul class="panel-list">
+              <li>Uses only the information needed to generate your profile</li>
+              <li>Returns results immediately on-page</li>
+              <li>Stores submissions only when backend storage is configured</li>
+              <li>Advanced symbolic guidance is not included in this version</li>
+            </ul>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="section intro">
+          <div class="section-heading">
+            <p class="eyebrow">How It Works</p>
+            <h2>A dry symbolic report, not a chatbot</h2>
+          </div>
+          <div class="intro-grid">
+            <article>
+              <h3>What you get</h3>
+              <p>
+                An instant automated readout of your core numerology numbers with concise,
+                structured interpretations.
+              </p>
+            </article>
+            <article>
+              <h3>What we use</h3>
+              <p>
+                Full name, email, birth date, optional birth time, and birth location. Nothing
+                more.
+              </p>
+            </article>
+            <article>
+              <h3>What comes later</h3>
+              <p>
+                A divinatory assistant and AI-assisted tarot sessions are planned, but not part of
+                this release.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section form-section" id="profile-form">
+          <div class="section-heading">
+            <p class="eyebrow">Generate Profile</p>
+            <h2>Enter your details</h2>
+          </div>
+
+          <div class="form-layout">
+            <form id="numerology-form" class="profile-form" novalidate>
+              <div class="field">
+                <label for="fullName">Full name</label>
+                <input id="fullName" name="fullName" type="text" autocomplete="name" required />
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+
+              <div class="field">
+                <label for="birthDate">Birth date</label>
+                <input id="birthDate" name="birthDate" type="date" required />
+              </div>
+
+              <div class="field">
+                <label for="birthTime">Birth time <span>Optional</span></label>
+                <input id="birthTime" name="birthTime" type="time" />
+              </div>
+
+              <div class="field field-wide">
+                <label for="birthLocation">Birth location</label>
+                <input
+                  id="birthLocation"
+                  name="birthLocation"
+                  type="text"
+                  autocomplete="off"
+                  placeholder="City, region, country"
+                  required
+                />
+              </div>
+
+              <div class="field field-wide consent">
+                <p>
+                  We only ask for the information needed to generate your numerology profile.
+                  Your free profile is generated automatically from the information you provide.
+                </p>
+              </div>
+
+              <div class="field field-wide">
+                <button class="button primary submit-button" type="submit">
+                  Generate Profile
+                </button>
+              </div>
+
+              <p id="form-status" class="form-status" aria-live="polite"></p>
+            </form>
+
+            <aside class="privacy-card" id="privacy-note">
+              <p class="eyebrow">Privacy Note</p>
+              <h3>Simple and honest by design</h3>
+              <p>
+                This MVP is built to collect the minimum needed for the report. If backend storage
+                is connected, submissions can be saved for future updates. If not, your profile is
+                calculated without persistent storage.
+              </p>
+              <p>
+                Advanced symbolic guidance is not included in this version. This is the baseline
+                profile layer only.
+              </p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section results-section" id="results" hidden>
+          <div class="section-heading">
+            <p class="eyebrow">Generated Profile</p>
+            <h2>Your numerology snapshot</h2>
+          </div>
+
+          <div class="results-summary">
+            <p id="results-name"></p>
+            <p id="results-meta"></p>
+          </div>
+
+          <div id="results-grid" class="results-grid"></div>
+
+          <div class="results-footer">
+            <p>
+              Deeper interpretation, divinatory guidance, and AI-assisted sessions are planned for
+              future tiers.
+            </p>
+          </div>
+        </section>
+
+        <section class="section future-tiers" id="future-tiers">
+          <div class="section-heading">
+            <p class="eyebrow">Coming Soon</p>
+            <h2>The next tiers</h2>
+          </div>
+          <div class="tier-grid">
+            <article class="tier-card">
+              <p class="tier-index">Tier 2</p>
+              <h3>Divinatory Assistant</h3>
+              <p>
+                A guided symbolic interface for deeper interpretation. Not included in this MVP.
+              </p>
+            </article>
+            <article class="tier-card">
+              <p class="tier-index">Tier 3</p>
+              <h3>AI-Assisted Tarot Session</h3>
+              <p>
+                A more personal and interactive symbolic session layer. Not included in this MVP.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="result-card-template">
+      <article class="result-card">
+        <div class="result-card-header">
+          <p class="result-label"></p>
+          <p class="result-number"></p>
+        </div>
+        <p class="result-meaning"></p>
+        <p class="result-detail"></p>
+      </article>
+    </template>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
